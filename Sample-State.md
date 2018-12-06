@@ -54,5 +54,8 @@
             }
         }
     }
+    session: {
+        currentUser: 3
+    }
 }
 ```
