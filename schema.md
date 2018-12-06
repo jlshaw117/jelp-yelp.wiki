@@ -11,7 +11,7 @@ password_digest | string    | not null, index
 
 column name     | data type | details
 ----------------|-----------|----------
-id              | integer   |not null
+id              | integer   |not null indexed
 name            | string    |not null unique index
 address         | string    |not null
 city            | string    |not null
@@ -20,3 +20,25 @@ owner_id        | integer   |
 price           | string    |not null
 phone_number    | string    |
 hours           | string    |
+
+##Reviews
+
+column name     | data type | details
+----------------|-----------|----------
+user_id         | integer   | not null, indexed
+buisness_id     | integer   | not null, indexed
+raiting         | integer   | not null
+body            | text      |
+
+##Tags
+
+column name     | data type | details
+----------------|-----------|----------
+name            | string    |not null
+
+##Taggings
+
+column name     | data type | details
+----------------|-----------|----------
+tag_id          | integer   | not null, indexed
+buisness_id     | integer   | not null, indexed
