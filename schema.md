@@ -15,6 +15,7 @@ column name     | data type | details
 ----------------|-----------|----------
 id              | integer   |not null indexed
 name            | string    |not null unique index
+category        | string    |not null
 address         | string    |not null
 city            | string    |not null
 state           | string    |not null

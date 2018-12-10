@@ -26,6 +26,7 @@
                 id: 1
                 name: The Krusty Krab,
                 address: 123 some steet,
+                category: resturaunt,
                 city: Bikini Bottom,
                 state: under the sea,
                 owner_id: 1,
@@ -37,6 +38,7 @@
                 id: 2
                 name: Chum Bucket,
                 address: 128 some steet,
+                category: resturaunt,
                 city: Bikini Bottom,
                 state: under the sea,
                 owner_id: 2,
