@@ -1,4 +1,4 @@
-##Users
+## Users
 
 column name     | data type | details
 ----------------|-----------|----------
@@ -9,7 +9,7 @@ l_name          | string    | not null
 session_token   | string    | not null, index
 password_digest | string    | not null, index
 
-##Buisness
+## Buisness
 
 column name     | data type | details
 ----------------|-----------|----------
@@ -23,7 +23,7 @@ price           | string    |not null
 phone_number    | string    |
 hours           | string    |
 
-##Reviews
+## Reviews
 
 column name     | data type | details
 ----------------|-----------|----------
@@ -32,13 +32,13 @@ buisness_id     | integer   | not null, indexed
 raiting         | integer   | not null
 body            | text      |
 
-##Tags
+## Tags
 
 column name     | data type | details
 ----------------|-----------|----------
 name            | string    |not null
 
-##Taggings
+## Taggings
 
 column name     | data type | details
 ----------------|-----------|----------
