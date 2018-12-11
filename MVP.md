@@ -1,5 +1,7 @@
 # MVP List
 
+Jelp is a clone of yelp. A website where users can search and view buisness in the area. Users can also read and leave reviews of buisnesses.
+
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, login, and guest/demo login (12/11/2018, 2 Days)
