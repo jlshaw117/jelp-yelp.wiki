@@ -3,11 +3,11 @@
 column name     | data type | details
 ----------------|-----------|----------
 id              | integer   | not null
-email           | string    | not null, unique
+email           | string    | not null
 f_name          | string    | not null
 l_name          | string    | not null
-session_token   | string    | not null, index
-password_digest | string    | not null, index
+session_token   | string    | not null
+password_digest | string    | not null
 
 + Index on `:username, unique: true`
 + Index on `:session_token, unique: true`
